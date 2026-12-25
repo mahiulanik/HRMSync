@@ -3,7 +3,7 @@ import User from "../models/userModel.js";
 import Employee from "../models/employeeModel.js";
 import bcrypt from "bcrypt";
 import sendEmail from "../config/sendEmail.js"
-import crypto from "crypto"
+import crypto from "node:crypto"
 import AppError from "../utils/AppError.js";
 
 
